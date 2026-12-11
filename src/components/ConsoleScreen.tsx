@@ -38,40 +38,66 @@ export function ConsoleScreen({ consoleId }: ConsoleScreenProps) {
       showsVerticalScrollIndicator={false}
     >
       <View style={styles.section}>
-        <Text style={styles.sectionTitle}>{content.historyTitle}</Text>
+        <Text accessibilityRole="header" style={styles.sectionTitle}>
+          {content.historyTitle}
+        </Text>
         <View style={styles.consoleImageFrame}>
           <Image
             source={visuals.consoleImage}
+            accessibilityLabel={`Foto do console ${content.tabTitle}`}
             style={styles.consoleImage}
             resizeMode="contain"
           />
         </View>
         {content.historyParagraphs.map((paragraph, index) => (
-          <Text key={`history-${index}`} style={styles.paragraph}>
+          <Text
+            key={`history-${index}`}
+            style={[
+              styles.paragraph,
+              index === content.historyParagraphs.length - 1 &&
+                styles.lastParagraph,
+            ]}
+          >
             {paragraph}
           </Text>
         ))}
       </View>
 
       <View style={styles.section}>
-        <Text style={styles.sectionTitle}>{content.specs.title}</Text>
-        <Text style={styles.paragraph}>{content.specs.subtitle}</Text>
+        <Text accessibilityRole="header" style={styles.sectionTitle}>
+          {content.specs.title}
+        </Text>
+        <Text style={[styles.paragraph, styles.gridIntro]}>
+          {content.specs.subtitle}
+        </Text>
         <InfoCardGrid items={specCards} cardColor={visuals.themeColor} />
       </View>
 
       <View style={styles.section}>
-        <Text style={styles.sectionTitle}>{content.game.title}</Text>
+        <Text accessibilityRole="header" style={styles.sectionTitle}>
+          {content.game.title}
+        </Text>
         {content.game.paragraphs.map((paragraph, index) => (
-          <Text key={`game-${index}`} style={styles.paragraph}>
+          <Text
+            key={`game-${index}`}
+            style={[
+              styles.paragraph,
+              index === content.game.paragraphs.length - 1 && styles.gridIntro,
+            ]}
+          >
             {paragraph}
           </Text>
         ))}
         <InfoCardGrid items={gameMetricCards} cardColor={visuals.themeColor} />
       </View>
 
-      <View style={styles.section}>
-        <Text style={styles.sectionTitle}>{content.conclusion.title}</Text>
-        <Text style={styles.paragraph}>{content.conclusion.text}</Text>
+      <View style={styles.lastSection}>
+        <Text accessibilityRole="header" style={styles.sectionTitle}>
+          {content.conclusion.title}
+        </Text>
+        <Text style={[styles.paragraph, styles.lastParagraph]}>
+          {content.conclusion.text}
+        </Text>
       </View>
     </ScrollView>
   );
@@ -80,32 +106,38 @@ export function ConsoleScreen({ consoleId }: ConsoleScreenProps) {
 const styles = StyleSheet.create({
   scrollView: {
     flex: 1,
-    backgroundColor: '#F5F5F5',
+    backgroundColor: '#F2F2F2',
   },
   contentContainer: {
     paddingHorizontal: 20,
-    paddingTop: 18,
-    paddingBottom: 28,
+    paddingTop: 20,
+    paddingBottom: 32,
   },
   section: {
-    marginBottom: 16,
+    marginBottom: 24,
+  },
+  lastSection: {
+    marginBottom: 8,
   },
   sectionTitle: {
     fontSize: 16,
+    lineHeight: 22,
     fontWeight: '700',
-    color: '#1A1A1A',
+    color: '#1F1F1F',
     textAlign: 'center',
-    marginBottom: 14,
+    marginBottom: 16,
   },
   consoleImageFrame: {
     width: '100%',
-    height: 220,
+    height: 224,
     backgroundColor: '#FFFFFF',
     borderRadius: 4,
-    padding: 12,
+    borderWidth: StyleSheet.hairlineWidth,
+    borderColor: '#E5E5E5',
+    padding: 14,
     alignItems: 'center',
     justifyContent: 'center',
-    marginBottom: 16,
+    marginBottom: 20,
   },
   consoleImage: {
     width: '100%',
@@ -113,8 +145,14 @@ const styles = StyleSheet.create({
   },
   paragraph: {
     fontSize: 14,
-    lineHeight: 21,
-    color: '#333333',
-    marginBottom: 12,
+    lineHeight: 22,
+    color: '#262626',
+    marginBottom: 14,
+  },
+  gridIntro: {
+    marginBottom: 14,
+  },
+  lastParagraph: {
+    marginBottom: 0,
   },
 });

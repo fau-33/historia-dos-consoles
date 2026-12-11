@@ -47,7 +47,7 @@ export default function App() {
             headerTitleAlign: 'left',
             headerShadowVisible: true,
             tabBarActiveTintColor: '#007AFF',
-            tabBarInactiveTintColor: '#8E8E93',
+            tabBarInactiveTintColor: '#757575',
             tabBarStyle: styles.tabBar,
             tabBarLabelStyle: styles.tabBarLabel,
             tabBarIcon: ({ focused, size }) => (
@@ -92,8 +92,8 @@ const styles = StyleSheet.create({
     backgroundColor: '#FFFFFF',
   },
   headerTitle: {
-    color: '#1A1A1A',
-    fontSize: 18,
+    color: '#1F1F1F',
+    fontSize: 19,
     fontWeight: '500',
   },
   tabBar: {

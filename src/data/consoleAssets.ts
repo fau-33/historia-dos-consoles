@@ -20,7 +20,7 @@ export const CONSOLE_VISUALS: Record<ConsoleId, ConsoleVisualConfig> = {
     tabIcon: require('../../assets/icons/tabs/playstation.png'),
   },
   nintendo: {
-    themeColor: '#E60012',
+    themeColor: '#D90416',
     consoleImage: require('../../assets/consoles/nes.jpg'),
     tabIcon: require('../../assets/icons/tabs/nintendo.png'),
   },

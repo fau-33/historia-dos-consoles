@@ -20,30 +20,32 @@ export function InfoCard({ icon, title, subtitle, backgroundColor }: InfoCardPro
 
 const styles = StyleSheet.create({
   card: {
-    width: '47%',
-    minHeight: 152,
+    width: '46.5%',
+    minHeight: 158,
     borderRadius: 8,
     paddingVertical: 18,
-    paddingHorizontal: 10,
+    paddingHorizontal: 12,
     alignItems: 'center',
     justifyContent: 'center',
   },
   icon: {
-    width: 56,
-    height: 56,
+    width: 58,
+    height: 58,
     tintColor: '#FFFFFF',
     marginBottom: 14,
   },
   title: {
     color: '#FFFFFF',
     fontSize: 13,
+    lineHeight: 18,
     fontWeight: '700',
     textAlign: 'center',
   },
   subtitle: {
     color: '#FFFFFF',
     fontSize: 12,
-    fontWeight: '400',
+    lineHeight: 17,
+    fontWeight: '500',
     textAlign: 'center',
     marginTop: 3,
   },
