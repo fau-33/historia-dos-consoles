@@ -21,6 +21,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "1f8435c7-49fd-4711-b8d8-4681b84d09cb"
+      }
+    },
+    "owner": "flavio33"
   }
 }
