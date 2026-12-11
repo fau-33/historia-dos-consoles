@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/icon.png" alt="Ícone do app História dos Consoles" width="96" />
+
 # 🎮 História dos Consoles
 
 **Aplicativo mobile em React Native, Expo e TypeScript que apresenta a trajetória, especificações técnicas e jogos marcantes de três consoles icônicos: Xbox, PlayStation e Nintendo (NES).**
@@ -7,7 +9,7 @@
 [![React Native](https://img.shields.io/badge/React%20Native-0.88-61DAFB?style=for-the-badge&logo=react&logoColor=111111)](https://reactnative.dev/)
 [![Expo](https://img.shields.io/badge/Expo-SDK%2058-000020?style=for-the-badge&logo=expo&logoColor=white)](https://expo.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-107C10?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fau-33/historia-dos-consoles/releases/tag/v1.0.0)
+[![Release v1.0.1](https://img.shields.io/badge/Release-v1.0.1-107C10?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fau-33/historia-dos-consoles/releases/tag/v1.0.1)
 [![License: MIT](https://img.shields.io/badge/License-MIT-555555?style=for-the-badge)](./LICENSE)
 
 </div>
@@ -68,13 +70,13 @@ Cada aba do aplicativo adota a identidade visual de sua marca, combinando fotogr
 
 ## 📦 Download & Demonstração
 
-O aplicativo já está compilado como **APK instalável para Android** via **EAS Build** (`preview` / distribuição interna) e publicado oficialmente na Release `v1.0.0`:
+O aplicativo já está compilado como **APK instalável para Android** via **EAS Build** (`preview` / distribuição interna) e publicado oficialmente na Release `v1.0.1` (`versionCode 2`, com o novo ícone principal e ícone adaptativo):
 
 | Recurso | Link Oficial |
 | :--- | :--- |
-| 📱 **Download direto do APK (Android)** | [historia-dos-consoles-v1.0.0.apk](https://github.com/fau-33/historia-dos-consoles/releases/download/v1.0.0/historia-dos-consoles-v1.0.0.apk) |
-| 🏷️ **Página da Release `v1.0.0`** | [github.com/fau-33/historia-dos-consoles/releases/tag/v1.0.0](https://github.com/fau-33/historia-dos-consoles/releases/tag/v1.0.0) |
-| ☁️ **Build no Expo (EAS)** | [expo.dev/accounts/flavio33/projects/historia-dos-consoles/builds/ab4ceb57...](https://expo.dev/accounts/flavio33/projects/historia-dos-consoles/builds/ab4ceb57-abe1-4719-acd8-7d495d7610ff) |
+| 📱 **Download direto do APK (Android)** | [historia-dos-consoles-v1.0.1.apk](https://github.com/fau-33/historia-dos-consoles/releases/download/v1.0.1/historia-dos-consoles-v1.0.1.apk) |
+| 🏷️ **Página da Release `v1.0.1`** | [github.com/fau-33/historia-dos-consoles/releases/tag/v1.0.1](https://github.com/fau-33/historia-dos-consoles/releases/tag/v1.0.1) |
+| ☁️ **Build no Expo (EAS)** | [expo.dev/accounts/flavio33/projects/historia-dos-consoles/builds/f6cb6ee1...](https://expo.dev/accounts/flavio33/projects/historia-dos-consoles/builds/f6cb6ee1-8e46-4328-b96e-fdaa20d78787) |
 
 > **Dica de instalação no Android:** baixe o arquivo `.apk` diretamente no smartphone, toque para abrir e, caso solicitado, permita a instalação a partir de fontes desconhecidas.
 
